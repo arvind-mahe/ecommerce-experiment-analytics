@@ -177,11 +177,10 @@ def build_user_sessions(orders_base: pd.DataFrame) -> pd.DataFrame:
 
     return sessions
 
-
 def create_non_purchase_sessions(
     purchase_sessions: pd.DataFrame,
     user_demographics: pd.DataFrame,
-    non_purchase_multiplier: float = 1.7,
+    non_purchase_multiplier: float = 5.67,
 ) -> pd.DataFrame:
     number_of_non_purchase_sessions = int(len(purchase_sessions) * non_purchase_multiplier)
 
@@ -442,7 +441,7 @@ def main():
     non_purchase_sessions = create_non_purchase_sessions(
         purchase_sessions,
         user_demographics,
-        non_purchase_multiplier=1.7,
+        non_purchase_multiplier=5.67,
     )
 
     print("Combining sessions...")
