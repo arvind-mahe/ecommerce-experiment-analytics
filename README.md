@@ -104,3 +104,10 @@ Day 0 completed: project setup, environment setup, documentation foundation, and
 - Day 0 completed: project setup, environment setup, documentation foundation, and Git initialization.
 - Day 1 completed: selected Olist public e-commerce dataset, downloaded raw CSV files, and created raw dataset profiling workflow.
 - Day 2 completed: built curated Parquet layer with schema cleaning, timestamp conversion, validation checks, and build summary reporting.
+
+## Status
+
+- Day 0 completed: project setup, environment setup, documentation foundation, and Git initialization.
+- Day 1 completed: selected Olist public e-commerce dataset, downloaded raw CSV files, and created raw dataset profiling workflow.
+- Day 2 completed: built curated Parquet layer with schema cleaning, timestamp conversion, validation checks, and build summary reporting.
+- Day 3 completed: built order-level analytics base table by joining Olist orders, customers, items, payments, reviews, products, and category translations.
