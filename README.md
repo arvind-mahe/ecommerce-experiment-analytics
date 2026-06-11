@@ -93,3 +93,8 @@ Conversion rate by segment
 Status
 
 Day 0 completed: project setup, environment setup, documentation foundation, and Git initialization.
+
+## Status
+
+- Day 0 completed: project setup, environment setup, documentation foundation, and Git initialization.
+- Day 1 completed: selected Olist public e-commerce dataset, downloaded raw CSV files, and created raw dataset profiling workflow.
