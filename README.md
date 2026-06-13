@@ -461,12 +461,33 @@ Dashboard sections:
 * Business recommendation
 
 ---
+## Dashboard Screenshots
 
+### Executive Summary
+
+![Executive Summary](assets/screenshots/dashboard_executive_summary.png)
+
+### A/B Test Results
+
+![A/B Test Results](assets/screenshots/dashboard_ab_test_results.png)
+
+### Funnel Analysis
+
+![Funnel Analysis](assets/screenshots/dashboard_funnel_analysis.png)
+
+### Segment Analysis
+
+![Segment Analysis](assets/screenshots/dashboard_segment_analysis.png)
+
+### Business Recommendation
+
+![Business Recommendation](assets/screenshots/dashboard_business_recommendation.png)
 ## Key Output Files
 
 | Output                             | Description                                          |
 | ---------------------------------- | ---------------------------------------------------- |
-| `outputs/funnel_summary.csv`       | Variant-level funnel conversion and drop-off metrics |
+| `outputs/funnel_summary.csv`       | Variant-level funnel conversion and drop-off 
+metrics |
 | `outputs/funnel_step_metrics.csv`  | Step-level funnel progression metrics                |
 | `outputs/ab_test_results.csv`      | Statistical A/B test result                          |
 | `outputs/ab_test_counts.csv`       | Control vs Treatment session and purchase counts     |
