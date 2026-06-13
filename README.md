@@ -139,3 +139,13 @@ Day 0 completed: project setup, environment setup, documentation foundation, and
 - Day 5 completed: built DuckDB SQL funnel analysis layer with conversion, drop-off, revenue, and step-level metrics.
 - Day 6 completed: added A/B testing statistical layer with two-proportion Z-test, lift calculation, confidence interval, and rollout decision.
 
+## Status
+
+- Day 0 completed: project setup, environment setup, documentation foundation, and Git initialization.
+- Day 1 completed: selected Olist public e-commerce dataset, downloaded raw CSV files, and created raw dataset profiling workflow.
+- Day 2 completed: built curated Parquet layer with schema cleaning, timestamp conversion, validation checks, and build summary reporting.
+- Day 3 completed: built order-level analytics base table by joining Olist orders, customers, items, payments, reviews, products, and category translations.
+- Day 4 completed: simulated product sessions, A/B test assignment, user demographics, and five-stage checkout funnel events.
+- Day 5 completed: built DuckDB SQL funnel analysis layer with conversion, drop-off, revenue, and step-level metrics.
+- Day 6 completed: added A/B testing statistical layer with two-proportion Z-test, lift calculation, confidence interval, and rollout decision.
+- Day 7 completed: added DuckDB segment analysis layer to compare Treatment impact by device, channel, customer type, state, and product category.
