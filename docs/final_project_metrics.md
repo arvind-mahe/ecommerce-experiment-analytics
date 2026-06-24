@@ -15,21 +15,21 @@
 |---|---:|
 | Control sessions | 321,253 |
 | Treatment sessions | 322,255 |
-| Control conversion rate | 14.98% |
-| Treatment conversion rate | 15.00% |
-| Absolute lift | 0.02% |
-| Relative lift | 0.17% |
-| P-value | 0.780579 |
-| 95% confidence interval for lift | [-0.15%, 0.20%] |
-| Decision | Continue experiment |
+| Control conversion rate | 24.77% |
+| Treatment conversion rate | 27.89% |
+| Absolute lift | 3.12% |
+| Relative lift | 12.59% |
+| P-value | 0.000000 |
+| 95% confidence interval for lift | [2.90%, 3.33%] |
+| Decision | Recommend rollout |
 
 ## Revenue Impact
 
 | Metric | Value |
 |---|---:|
-| Control revenue per session | $24.13 |
-| Treatment revenue per session | $23.80 |
-| Revenue per session lift | $-0.33 |
+| Control revenue per session | $39.76 |
+| Treatment revenue per session | $44.26 |
+| Revenue per session lift | $4.50 |
 
 ## Segment Highlight
 

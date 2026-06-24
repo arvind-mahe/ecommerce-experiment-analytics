@@ -9,7 +9,9 @@ OUTPUT_DIR = Path("outputs")
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 ALPHA = 0.05
-
+MIN_ABSOLUTE_LIFT = 0.005   # 0.50 percentage points
+MIN_RELATIVE_LIFT = 0.02    # 2%
+MIN_RPS_LIFT = 0.00         # revenue/session must be positive
 
 def load_sessions() -> pd.DataFrame:
     path = ANALYTICS_DIR / "user_sessions.parquet"
@@ -88,12 +90,21 @@ def run_two_proportion_ztest(ab_counts: pd.DataFrame) -> dict:
     absolute_lift = treatment_rate - control_rate
     relative_lift = absolute_lift / control_rate if control_rate != 0 else np.nan
 
-    if p_value < ALPHA and absolute_lift > 0:
+    rps_lift = float(treatment["revenue_per_session"] - control["revenue_per_session"])
+    if (
+    p_value < ALPHA
+    and absolute_lift >= MIN_ABSOLUTE_LIFT
+    and relative_lift >= MIN_RELATIVE_LIFT
+    and rps_lift > MIN_RPS_LIFT
+    and ci_low > 0
+    ):
         decision = "Recommend rollout"
     elif p_value < ALPHA and absolute_lift < 0:
         decision = "Reject treatment"
+    elif absolute_lift > 0 and rps_lift > 0:
+        decision = "Continue experiment / targeted rollout candidate"
     else:
-        decision = "Continue experiment"
+        decision = "Do not roll out broadly; continue experiment"
 
     return {
         "control_sessions": control_sessions,

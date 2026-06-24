@@ -221,7 +221,9 @@ def create_non_purchase_sessions(
             ),
             "customer_state": sampled_users["signup_state"].values,
             "product_category": sampled_users["primary_product_category"].values,
-            "revenue": 0.0,
+            "revenue": (
+                sampled_users["total_customer_revenue"] / sampled_users["total_orders"]
+                ).fillna(0).values,
             "avg_review_score": np.nan,
             "purchase_to_delivery_days": np.nan,
             "is_late_delivery": False,
@@ -454,6 +456,18 @@ def main():
 
     print("Building funnel events...")
     funnel_events = build_funnel_events(sessions, user_demographics)
+    # Use actual funnel completion as the source of truth for purchase conversion
+
+    purchase_session_ids = set(
+    funnel_events.loc[
+        funnel_events["event_name"] == "purchase_complete",
+        "session_id"
+    ]
+    )
+    sessions["is_purchase_session"] = sessions["session_id"].isin(purchase_session_ids)
+    # Revenue should only count for sessions that actually converted
+    sessions.loc[~sessions["is_purchase_session"], "revenue"] = 0.0
+    
 
     print("Validating outputs...")
     validate_simulated_outputs(sessions, funnel_events, user_demographics)
