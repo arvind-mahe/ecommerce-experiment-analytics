@@ -593,6 +593,18 @@ outputs/ab_test_summary.txt
 and displayed in the Streamlit dashboard.
 
 ---
+## Final A/B Test Result
+
+| Metric | Value |
+|---|---:|
+| Control conversion rate | 24.77% |
+| Treatment conversion rate | 27.89% |
+| Absolute lift | 3.12 percentage points |
+| Relative lift | 12.59% |
+| P-value | < 0.001 |
+| 95% confidence interval | [2.90%, 3.33%] |
+| Revenue per session lift | +$4.50 |
+| Decision | Recommend rollout |
 
 ## Project Value
 
